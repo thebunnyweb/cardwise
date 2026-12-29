@@ -1,0 +1,317 @@
+{
+  "schema": 1,
+  "updated": "2026-12-28",
+  "cards": [
+    {
+      "id": "sapphire-preferred", "name": "Sapphire Preferred", "issuer": "Chase", "network": "visa",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+      "annualFee": 95, "foreignFee": 0, "baseRate": 1, "currency": "points",
+      "rules": [
+        {"id": "csp-3", "rate": 3, "categories": ["dining", "streaming", "gas"]},
+        {"id": "csp-grocery", "rate": 3, "categories": ["groceries"], "onlineOnly": true},
+        {"id": "csp-travel", "rate": 2, "categories": ["flights", "hotels", "travel", "transit"]}
+      ],
+      "finish": {"top": 2776218, "lightInk": true, "bottom": 928338}
+    },
+    {
+      "id": "sapphire-reserve", "name": "Sapphire Reserve", "issuer": "Chase", "network": "visa",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+      "annualFee": 795, "foreignFee": 0, "baseRate": 1, "currency": "points",
+      "rules": [
+        {"id": "csr-travel", "rate": 4, "categories": ["flights", "hotels"]},
+        {"id": "csr-dining", "rate": 3, "categories": ["dining"]}
+      ],
+      "note": "4× needs a direct booking with the airline or hotel.",
+      "finish": {"bottom": 659741, "lightInk": true, "top": 2569805}
+    },
+    {
+      "id": "freedom-unlimited", "name": "Freedom Unlimited", "issuer": "Chase", "network": "visa",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+      "annualFee": 0, "foreignFee": 0, "baseRate": 1.5, "currency": "points",
+      "rules": [
+        {"id": "cfu-3", "rate": 3, "categories": ["dining", "drugstore"]}
+      ],
+      "pointsNeed": ["sapphire-preferred", "sapphire-reserve"],
+      "finish": {"bottom": 2385832, "lightInk": true, "top": 6269148}
+    },
+    {
+      "id": "freedom-flex", "name": "Freedom Flex", "issuer": "Chase", "network": "mastercard",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+      "annualFee": 0, "foreignFee": 0, "baseRate": 1, "currency": "points",
+      "rules": [
+        {"id": "cff-3", "rate": 3, "categories": ["dining", "drugstore"]},
+        {"id": "cff-2027q1", "rate": 5, "categories": ["groceries", "streaming"], "cap": {"period": "quarter", "amount": 1500, "group": "cff-rotating"}, "needsActivation": true, "starts": "2027-01-01", "ends": "2027-04-01"}
+      ],
+      "pointsNeed": ["sapphire-preferred", "sapphire-reserve"],
+      "finish": {"bottom": 4032190, "lightInk": true, "top": 9422056}
+    },
+    {
+      "id": "prime-visa", "name": "Prime Visa", "issuer": "Chase", "network": "visa",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
+      "annualFee": 0, "foreignFee": 0, "baseRate": 1, "currency": "cash",
+      "rules": [
+        {"id": "prime-5", "rate": 5, "merchants": ["amazon", "whole foods", "audible"]},
+        {"id": "prime-2", "rate": 2, "categories": ["dining", "gas", "transit"]}
+      ],
+      "note": "5% needs a Prime membership.",
+      "finish": {"bottom": 1448995, "lightInk": true, "top": 3884626}
+    },
+    {
+      "id": "amex-gold", "name": "Gold", "issuer": "American Express", "network": "amex",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+      "annualFee": 325, "foreignFee": 0, "baseRate": 1, "currency": "points",
+      "rules": [
+        {"id": "gold-dining", "rate": 4, "categories": ["dining"], "cap": {"period": "year", "amount": 50000, "group": "gold-dining"}},
+        {"id": "gold-grocery", "rate": 4, "categories": ["groceries"], "cap": {"period": "year", "amount": 25000, "group": "gold-grocery"}, "usOnly": true},
+        {"id": "gold-flights", "rate": 3, "categories": ["flights"]}
+      ],
+      "finish": {"bottom": 11831871, "lightInk": false, "top": 15322771}
+    },
+    {
+      "id": "amex-platinum", "name": "Platinum", "issuer": "American Express", "network": "amex",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+      "annualFee": 895, "foreignFee": 0, "baseRate": 1, "currency": "points",
+      "rules": [
+        {"id": "plat-flights", "rate": 5, "categories": ["flights"], "cap": {"period": "year", "amount": 500000, "group": "plat-flights"}}
+      ],
+      "finish": {"bottom": 10725550, "lightInk": false, "top": 15001320}
+    },
+    {
+      "id": "blue-cash-preferred", "name": "Blue Cash Preferred", "issuer": "American Express", "network": "amex",
+      "checked": "2026-12-28", "secondHand": true, "source": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
+      "annualFee": 95, "foreignFee": 0.027, "baseRate": 1, "currency": "cash",
+      "rules": [
+        {"id": "bcp-grocery", "rate": 6, "categories": ["groceries"], "cap": {"period": "year", "amount": 6000, "group": "bcp-grocery"}, "usOnly": true},
+        {"id": "bcp-streaming", "rate": 6, "categories": ["streaming"], "usOnly": true},
+        {"id": "bcp-gas", "rate": 3, "categories": ["gas"], "usOnly": true},
+        {"id": "bcp-transit", "rate": 3, "categories": ["transit"]}
+      ],
+      "finish": {"bottom": 4952000, "lightInk": true, "top": 10275302}
+    },
+    {
+      "id": "double-cash", "name": "Double Cash", "issuer": "Citi", "network": "mastercard",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+      "annualFee": 0, "foreignFee": 0.03, "baseRate": 2, "currency": "points",
+      "rules": [],
+      "pointsNeed": ["strata-premier", "strata-elite"],
+      "finish": {"bottom": 3099245, "lightInk": true, "top": 7245749}
+    },
+    {
+      "id": "strata-premier", "name": "Strata Premier", "issuer": "Citi", "network": "mastercard",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+      "annualFee": 95, "foreignFee": 0, "baseRate": 1, "currency": "points",
+      "rules": [
+        {"id": "strata-3", "rate": 3, "categories": ["flights", "hotels", "dining", "groceries", "gas"]}
+      ],
+      "finish": {"bottom": 1056312, "lightInk": true, "top": 3560062}
+    },
+    {
+      "id": "costco-visa", "name": "Costco Anywhere", "issuer": "Citi", "network": "visa",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://www.citi.com/credit-cards/citi-costco-anywhere-visa-credit-card",
+      "annualFee": 0, "foreignFee": 0, "baseRate": 1, "currency": "cash",
+      "rules": [
+        {"id": "costco-gas5", "rate": 5, "categories": ["gas"], "merchants": ["costco"], "cap": {"period": "year", "amount": 7000, "group": "costco-gas"}},
+        {"id": "costco-gas4", "rate": 4, "categories": ["gas"], "cap": {"period": "year", "amount": 7000, "group": "costco-gas"}},
+        {"id": "costco-3", "rate": 3, "categories": ["dining", "flights", "hotels", "travel"]},
+        {"id": "costco-2", "rate": 2, "merchants": ["costco"]}
+      ],
+      "note": "Needs a paid Costco membership.",
+      "finish": {"bottom": 7174534, "lightInk": false, "top": 12174028}
+    },
+    {
+      "id": "venture-x", "name": "Venture X", "issuer": "Capital One", "network": "visa",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://www.capitalone.com/credit-cards/venture-x/",
+      "annualFee": 395, "foreignFee": 0, "baseRate": 2, "currency": "points",
+      "rules": [],
+      "finish": {"bottom": 1185566, "lightInk": true, "top": 3818576}
+    },
+    {
+      "id": "savor", "name": "Savor", "issuer": "Capital One", "network": "mastercard",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://www.capitalone.com/credit-cards/savor/",
+      "annualFee": 0, "foreignFee": 0, "baseRate": 1, "currency": "cash",
+      "rules": [
+        {"id": "savor-3", "rate": 3, "categories": ["dining", "groceries", "entertainment", "streaming"]}
+      ],
+      "finish": {"bottom": 8269602, "lightInk": true, "top": 13134154}
+    },
+    {
+      "id": "active-cash", "name": "Active Cash", "issuer": "Wells Fargo", "network": "visa",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
+      "annualFee": 0, "foreignFee": 0.03, "baseRate": 2, "currency": "cash",
+      "rules": [],
+      "finish": {"bottom": 9182498, "lightInk": true, "top": 14042431}
+    },
+    {
+      "id": "autograph", "name": "Autograph", "issuer": "Wells Fargo", "network": "visa",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://creditcards.wellsfargo.com/autograph-visa-credit-card/",
+      "annualFee": 0, "foreignFee": 0, "baseRate": 1, "currency": "cash",
+      "rules": [
+        {"id": "autograph-3", "rate": 3, "categories": ["dining", "flights", "hotels", "travel", "gas", "transit", "streaming", "phone"]}
+      ],
+      "finish": {"bottom": 2497597, "lightInk": true, "top": 5982842}
+    },
+    {
+      "id": "discover-it", "name": "it Cash Back", "issuer": "Discover", "network": "discover",
+      "checked": "2026-12-28", "secondHand": true, "source": "https://www.discover.com/credit-cards/cash-back/it-card.html",
+      "annualFee": 0, "foreignFee": 0, "baseRate": 1, "currency": "cash",
+      "rules": [
+        {"id": "discover-2027q1", "rate": 5, "categories": ["groceries", "homeImprovement", "departmentStore"], "cap": {"period": "quarter", "amount": 1500, "group": "discover-rotating"}, "usOnly": true, "needsActivation": true, "starts": "2027-01-01", "ends": "2027-04-01"}
+      ],
+      "finish": {"bottom": 13130270, "lightInk": true, "top": 15768139}
+    },
+    {
+      "id": "apple-card", "name": "Apple Card", "issuer": "Apple", "network": "mastercard",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://www.apple.com/apple-card/",
+      "annualFee": 0, "foreignFee": 0, "baseRate": 2, "currency": "cash",
+      "rules": [
+        {"id": "apple-3", "rate": 3, "merchants": ["apple", "nike", "uber", "uber eats", "walgreens", "duane reade", "exxon", "mobil", "ace hardware", "chargepoint"]}
+      ],
+      "note": "2% and 3% are for Apple Pay. Without it you earn 1%.",
+      "finish": {"bottom": 14277340, "lightInk": false, "top": 16448250}
+    },
+    {
+      "id": "blue-cash-everyday", "name": "Blue Cash Everyday", "issuer": "American Express", "network": "amex",
+      "checked": "2026-12-28", "secondHand": true, "source": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
+      "annualFee": 0, "foreignFee": 0.027, "baseRate": 1, "currency": "cash",
+      "rules": [
+        {"id": "bce-grocery", "rate": 3, "categories": ["groceries"], "cap": {"period": "year", "amount": 6000, "group": "bce-grocery"}, "usOnly": true},
+        {"id": "bce-gas", "rate": 3, "categories": ["gas"], "cap": {"period": "year", "amount": 6000, "group": "bce-gas"}, "usOnly": true},
+        {"id": "bce-online", "rate": 3, "categories": ["online"], "cap": {"period": "year", "amount": 6000, "group": "bce-online"}, "usOnly": true}
+      ],
+      "finish": {"bottom": 7319759, "lightInk": false, "top": 12180715}
+    },
+    {
+      "id": "amex-green", "name": "Green", "issuer": "American Express", "network": "amex",
+      "checked": "2026-12-28", "secondHand": true, "source": "https://www.americanexpress.com/us/credit-cards/card/green/",
+      "annualFee": 150, "foreignFee": 0, "baseRate": 1, "currency": "points",
+      "rules": [
+        {"id": "green-3", "rate": 3, "categories": ["dining", "flights", "hotels", "travel", "transit"]}
+      ],
+      "finish": {"bottom": 3104067, "lightInk": true, "top": 8366476}
+    },
+    {
+      "id": "strata-elite", "name": "Strata Elite", "issuer": "Citi", "network": "mastercard",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
+      "annualFee": 595, "foreignFee": 0, "baseRate": 1.5, "currency": "points",
+      "rules": [
+        {"id": "elite-dining", "rate": 3, "categories": ["dining"]}
+      ],
+      "note": "Restaurants earn 6× on Friday and Saturday, 6 PM to 6 AM ET. Cardwise counts 3×.",
+      "finish": {"bottom": 790036, "lightInk": true, "top": 2830138}
+    },
+    {
+      "id": "venture", "name": "Venture", "issuer": "Capital One", "network": "visa",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://www.capitalone.com/credit-cards/venture/",
+      "annualFee": 95, "foreignFee": 0, "baseRate": 2, "currency": "points",
+      "rules": [],
+      "note": "Comes as Visa or Mastercard. Check yours, because Costco stores only take Visa.",
+      "finish": {"bottom": 1520982, "lightInk": true, "top": 4091036}
+    },
+    {
+      "id": "ventureone", "name": "VentureOne", "issuer": "Capital One", "network": "visa",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://www.capitalone.com/credit-cards/ventureone/",
+      "annualFee": 0, "foreignFee": 0, "baseRate": 1.25, "currency": "points",
+      "rules": [],
+      "note": "Comes as Visa or Mastercard. Check yours, because Costco stores only take Visa.",
+      "finish": {"bottom": 4872039, "lightInk": true, "top": 9082790}
+    },
+    {
+      "id": "quicksilver", "name": "Quicksilver", "issuer": "Capital One", "network": "mastercard",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://www.capitalone.com/credit-cards/quicksilver/",
+      "annualFee": 0, "foreignFee": 0, "baseRate": 1.5, "currency": "cash",
+      "rules": [],
+      "note": "Comes as Visa or Mastercard. Check yours, because Costco stores only take Visa.",
+      "finish": {"bottom": 9147292, "lightInk": false, "top": 13554648}
+    },
+    {
+      "id": "bofa-unlimited", "name": "Unlimited Cash", "issuer": "Bank of America", "network": "visa",
+      "checked": "2026-12-28", "secondHand": true, "source": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/",
+      "annualFee": 0, "foreignFee": 0.03, "baseRate": 1.5, "currency": "cash",
+      "rules": [],
+      "finish": {"bottom": 8000806, "lightInk": true, "top": 13121610}
+    },
+    {
+      "id": "bofa-travel", "name": "Travel Rewards", "issuer": "Bank of America", "network": "visa",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
+      "annualFee": 0, "foreignFee": 0, "baseRate": 1.5, "currency": "cash",
+      "rules": [],
+      "finish": {"bottom": 1715800, "lightInk": true, "top": 3956382}
+    },
+    {
+      "id": "bofa-premium", "name": "Premium Rewards", "issuer": "Bank of America", "network": "visa",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/",
+      "annualFee": 95, "foreignFee": 0, "baseRate": 1.5, "currency": "cash",
+      "rules": [
+        {"id": "bofa-premium-2", "rate": 2, "categories": ["dining", "flights", "hotels", "travel", "transit"]}
+      ],
+      "finish": {"bottom": 1974566, "lightInk": true, "top": 4869976}
+    },
+    {
+      "id": "autograph-journey", "name": "Autograph Journey", "issuer": "Wells Fargo", "network": "visa",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://creditcards.wellsfargo.com/autograph-journey-visa-credit-card/",
+      "annualFee": 95, "foreignFee": 0, "baseRate": 1, "currency": "points",
+      "rules": [
+        {"id": "journey-hotels", "rate": 5, "categories": ["hotels"]},
+        {"id": "journey-flights", "rate": 4, "categories": ["flights"]},
+        {"id": "journey-3", "rate": 3, "categories": ["dining", "travel", "transit", "gas", "phone", "streaming"]}
+      ],
+      "finish": {"bottom": 1321020, "lightInk": true, "top": 3561594}
+    },
+    {
+      "id": "altitude-go", "name": "Altitude Go", "issuer": "U.S. Bank", "network": "visa",
+      "checked": "2026-12-28", "secondHand": true, "source": "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html",
+      "annualFee": 0, "foreignFee": 0, "baseRate": 1, "currency": "cash",
+      "rules": [
+        {"id": "go-dining", "rate": 4, "categories": ["dining"], "cap": {"period": "quarter", "amount": 2000, "group": "go-dining"}},
+        {"id": "go-2", "rate": 2, "categories": ["groceries", "gas", "streaming"]}
+      ],
+      "finish": {"bottom": 1792624, "lightInk": true, "top": 5219256}
+    },
+    {
+      "id": "altitude-connect", "name": "Altitude Connect", "issuer": "U.S. Bank", "network": "visa",
+      "checked": "2026-12-28", "secondHand": false, "source": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+      "annualFee": 0, "foreignFee": 0, "baseRate": 1, "currency": "cash",
+      "rules": [
+        {"id": "connect-travel", "rate": 4, "categories": ["flights", "hotels", "travel"]},
+        {"id": "connect-gas", "rate": 4, "categories": ["gas"], "cap": {"period": "quarter", "amount": 1000, "group": "connect-gas"}},
+        {"id": "connect-2", "rate": 2, "categories": ["dining", "groceries", "streaming"]}
+      ],
+      "finish": {"bottom": 2305864, "lightInk": true, "top": 5925772}
+    },
+    {
+      "id": "robinhood-gold", "name": "Gold Card", "issuer": "Robinhood", "network": "visa",
+      "checked": "2026-12-28", "secondHand": true, "source": "https://robinhood.com/us/en/support/articles/robinhood-gold-card-rewards",
+      "annualFee": 0, "foreignFee": 0.03, "baseRate": 3, "currency": "cash",
+      "rules": [],
+      "note": "Needs Robinhood Gold, $50 a year. Cards opened before July 2026 have no foreign fee.",
+      "finish": {"bottom": 10254900, "lightInk": false, "top": 14270076}
+    },
+    {
+      "id": "target-circle", "name": "Circle Card", "issuer": "Target", "network": "mastercard",
+      "checked": "2026-12-28", "secondHand": true, "source": "https://www.target.com/circlecard",
+      "annualFee": 0, "foreignFee": 0.03, "baseRate": 1, "currency": "cash",
+      "rules": [
+        {"id": "target-5", "rate": 5, "merchants": ["target"]},
+        {"id": "target-2", "rate": 2, "categories": ["dining", "gas"]}
+      ],
+      "note": "For the Mastercard version. The foreign fee is our guess; Target's page doesn't give one.",
+      "finish": {"bottom": 10492699, "lightInk": true, "top": 14371652}
+    },
+    {
+      "id": "fidelity-visa", "name": "Rewards Visa", "issuer": "Fidelity", "network": "visa",
+      "checked": "2026-12-28", "secondHand": true, "source": "https://www.fidelity.com/go/visa-signature-rewards-1502",
+      "annualFee": 0, "foreignFee": 0, "baseRate": 2, "currency": "cash",
+      "rules": [],
+      "note": "2% needs rewards paid into a Fidelity account.",
+      "finish": {"bottom": 1919532, "lightInk": true, "top": 5016155}
+    },
+    {
+      "id": "paypal-cashback", "name": "Cashback Mastercard", "issuer": "PayPal", "network": "mastercard",
+      "checked": "2026-12-28", "secondHand": true, "source": "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard",
+      "annualFee": 0, "foreignFee": 0.03, "baseRate": 1.5, "currency": "cash",
+      "rules": [],
+      "note": "Checking out with PayPal earns 3%. Cardwise counts 1.5%.",
+      "finish": {"bottom": 1190236, "lightInk": true, "top": 2906792}
+    }
+  ]
+}
